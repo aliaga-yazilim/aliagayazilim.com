@@ -1396,6 +1396,27 @@ h1, h2, h3, h4, h5, h6 {
   flex-wrap: wrap;
 }
 
+/* Demo Siteler: Önizleme Görseli */
+.demo-preview {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-soft);
+}
+
+.demo-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.35s ease;
+}
+
+.reference-card:hover .demo-preview img {
+  transform: scale(1.03);
+}
+
 /* Responsive (Mobil & Tablet Pixel-Perfect Uyum) */
 @media (max-width: 1024px) {
   .hero-grid,

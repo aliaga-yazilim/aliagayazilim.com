@@ -228,6 +228,7 @@ export const REFERENCES = [
   {
     domain: 'aliagakombibakim.com',
     url: 'https://aliagakombibakim.com',
+    image: 'assets/img/referanslar/ref-aliagakombibakim.webp',
     title: 'Aliağa Kombi Bakım Servisi',
     sectorLabel: 'Kombi Bakım Servisi',
     relatedRoute: 'kombi-bakim-web-sitesi',
@@ -237,6 +238,7 @@ export const REFERENCES = [
   {
     domain: 'asmakinaotomasyon.com',
     url: 'https://asmakinaotomasyon.com',
+    image: 'assets/img/referanslar/ref-asmakinaotomasyon.webp',
     title: 'AS Makina Otomasyon',
     sectorLabel: 'Makina Otomasyon Yazılım Çözümleri',
     relatedRoute: 'yapay-zeka-destekli-otomasyon-hizmetleri',
@@ -244,15 +246,15 @@ export const REFERENCES = [
     tags: ['Endüstriyel Web Sitesi', 'Makina & Otomasyon', 'B2B Teklif Altyapısı', 'Kurumsal SEO']
   },
   {
-    domain: 'gursemabeauty.com',
-    url: 'https://gursemabeauty.com',
-    title: 'Gürsema Beauty Center',
-    sectorLabel: 'Güzellik ve Bakım Merkezi',
-    relatedRoute: 'guzellik-salonlari-web-sitesi',
-    summary: 'Cilt bakımı, lazer epilasyon ve bölgesel incelme uygulamaları sunan güzellik ve bakım merkezi için estetik UI/UX arayüz, uygulama tanıtım sayfaları ve online randevu dönüşüm sistemi.',
-    tags: ['Güzellik Merkezi UI/UX', 'Online Randevu & İletişim', 'Sosyal Medya Entegrasyonu', 'Mobil Öncelikli Tasarım']
-  }
-];
+    domain: 'izmircelikyapimetal.com',
+    url: 'https://izmircelikyapimetal.com',
+    image: 'assets/img/referanslar/ref-izmircelikyapimetal.webp',
+    title: 'İzmir Çelik Yapı Ferforje',
+    sectorLabel: 'Demir Doğrama & Çelik Yapı',
+    relatedRoute: 'demir-dograma-web-sitesi',
+    summary: 'İzmir genelinde demir doğrama, ferforje, çelik çatı ve çelik konstrüksiyon imalatı yapan firma için 18 hizmet kategorisi, çalışmalar galerisi, 30 ilçe hizmet bölgesi sayfaları ve WhatsApp teklif dönüşüm altyapısı.',
+    tags: ['Kurumsal Web Tasarım', 'Hizmet Bölgesi SEO', 'Çalışmalar Galerisi', 'WhatsApp Teklif Modülü']
+  }];
 
 function renderReferencesCards(routePath) {
   const rootPrefix = getRootPrefix(routePath);
@@ -265,6 +267,9 @@ function renderReferencesCards(routePath) {
           <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
           <span class="browser-url">${ref.domain}</span>
         </div>
+        <a href="${ref.url}" target="_blank" rel="noopener noreferrer" class="demo-preview" aria-label="${ref.title} sitesini aç">
+          <img src="${rootPrefix}${ref.image}" alt="${ref.title} (${ref.domain}) ana sayfa önizlemesi" width="800" height="500" loading="lazy" decoding="async">
+        </a>
         <div class="reference-visual">
           <span class="reference-sector-badge">✓ ${ref.sectorLabel}</span>
           <h3 class="reference-domain-title">
@@ -330,30 +335,7 @@ function renderHeader(routePath) {
       <nav class="main-nav" data-main-nav aria-label="Ana Navigasyon">
         <a href="${pageHref(rootPrefix, '')}" class="nav-link">Ana Sayfa</a>
 
-        <div class="nav-item-dropdown">
-          <a href="${pageHref(rootPrefix, 'web-tasarim')}" class="nav-link">Hizmetlerimiz ▾</a>
-          <div class="dropdown-menu">
-            <a href="${pageHref(rootPrefix, 'web-tasarim')}" class="dropdown-link">Web Tasarım <span class="badge-mini">UI/UX</span></a>
-            <a href="${pageHref(rootPrefix, 'web-sitesi')}" class="dropdown-link">Kurumsal Web Sitesi <span class="badge-mini">Anahtar Teslim</span></a>
-            <a href="${pageHref(rootPrefix, 'seo-hizmetleri')}" class="dropdown-link">SEO Hizmetleri <span class="badge-mini">1. Sıra</span></a>
-            <a href="${pageHref(rootPrefix, 'google-bussiness')}" class="dropdown-link">Google Business Danışmanlık <span class="badge-mini">Harita</span></a>
-            <a href="${pageHref(rootPrefix, 'e-ticaret')}" class="dropdown-link">E-Ticaret Kurulumu <span class="badge-mini">B2C/B2B</span></a>
-            <a href="${pageHref(rootPrefix, 'mobil-uygulama')}" class="dropdown-link">Mobil Uygulama <span class="badge-mini">iOS/Android</span></a>
-            <a href="${pageHref(rootPrefix, 'mail-hizmetleri')}" class="dropdown-link">Kurumsal Mail Hizmetleri <span class="badge-mini">Spamsiz</span></a>
-          </div>
-        </div>
-
-        <div class="nav-item-dropdown">
-          <a href="${pageHref(rootPrefix, 'yapay-zeka-danismanlik')}" class="nav-link">Yapay Zeka &amp; Otomasyon ▾</a>
-          <div class="dropdown-menu">
-            <a href="${pageHref(rootPrefix, 'yapay-zeka-danismanlik')}" class="dropdown-link">Yapay Zeka Danışmanlık <span class="badge-mini">AI Strateji</span></a>
-            <a href="${pageHref(rootPrefix, 'yapay-zeka-destekli-otomasyon-hizmetleri')}" class="dropdown-link">AI Otomasyon Hizmetleri <span class="badge-mini">7/24 Akış</span></a>
-            <a href="${pageHref(rootPrefix, 'yapay-zeka-destekli-musteri-temsilcisi')}" class="dropdown-link">AI Müşteri Temsilcisi <span class="badge-mini">Asistan</span></a>
-            <a href="${pageHref(rootPrefix, 'kurumsal-yapay-zeka-donusum-hizmetleri')}" class="dropdown-link">Kurumsal AI Dönüşümü <span class="badge-mini">360°</span></a>
-          </div>
-        </div>
-
-        <a href="${pageHref(rootPrefix, 'sektorler')}" class="nav-link">Sektörler (53+)</a>
+        <a href="${pageHref(rootPrefix, 'demo')}" class="nav-link">Demo</a>
         <a href="${pageHref(rootPrefix, 'referanslar')}" class="nav-link">Referanslarımız</a>
         <a href="${pageHref(rootPrefix, 'hakkimizda')}" class="nav-link">Hakkımızda</a>
         <a href="${pageHref(rootPrefix, 'iletisim')}" class="nav-link">İletişim</a>
@@ -518,6 +500,7 @@ function renderFooter(routePath, contextTitle = 'Ücretsiz Dijital Danışmanlı
             <li><a href="${pageHref(rootPrefix, 'yapay-zeka-destekli-musteri-temsilcisi')}">AI Müşteri Temsilcisi (7/24 Bot)</a></li>
             <li><a href="${pageHref(rootPrefix, 'kurumsal-yapay-zeka-donusum-hizmetleri')}">Kurumsal Yapay Zeka Dönüşümü</a></li>
             <li><a href="${pageHref(rootPrefix, 'sektorler')}">Tüm Sektörel Çözümler (53+)</a></li>
+            <li><a href="${pageHref(rootPrefix, 'demo')}">Demo Siteler (Gur CMS)</a></li>
             <li><a href="${pageHref(rootPrefix, 'referanslar')}">Referanslarımız</a></li>
             <li><a href="${pageHref(rootPrefix, 'hakkimizda')}">Hakkımızda</a></li>
             <li><a href="${pageHref(rootPrefix, 'iletisim')}">İletişim &amp; Destek Talebi</a></li>
@@ -1508,6 +1491,136 @@ function buildSectorsIndexPage() {
   return writePage(routePath, html);
 }
 
+// 5b. DEMO SAYFASI (Gur CMS ile hazırlanan demo siteler)
+// Adresler değişirse yalnızca buradaki url / domain alanlarını güncelleyin.
+const DEMO_SITES = [
+  {
+    title: 'Demo Beauty',
+    domain: 'demo-beauty.aliagayazilim.com',
+    url: 'https://demo-beauty.aliagayazilim.com/',
+    image: 'assets/img/demo/demo-beauty.webp',
+    label: 'Güzellik & Bakım Merkezi',
+    summary: 'Cilt bakımı ve güzellik merkezleri için fiyat listesi, paketler, uzman kadrosu ve online randevu formu içeren şık ve mobil öncelikli tema.',
+    tags: ['Fiyat Listesi', 'Paketler', 'Uzman Kadro', 'Online Randevu']
+  },
+  {
+    title: 'Demo Hizmet',
+    domain: 'demo-service.aliagayazilim.com',
+    url: 'https://demo-service.aliagayazilim.com/',
+    image: 'assets/img/demo/demo-service.webp',
+    label: 'Hizmet İşletmesi',
+    summary: 'Klinik, servis ve hizmet işletmeleri için hizmet sayfaları, online randevu, müşteri yorumları ve iletişim formlarıyla dönüşüm odaklı yapı.',
+    tags: ['Hizmet Sayfaları', 'Online Randevu', 'Müşteri Yorumları', 'Çok Dilli']
+  },
+  {
+    title: 'Demo E-Ticaret',
+    domain: 'demo-eticaret.aliagayazilim.com',
+    url: 'https://demo-eticaret.aliagayazilim.com/',
+    image: 'assets/img/demo/demo-eticaret.webp',
+    label: 'E-Ticaret Mağazası',
+    summary: 'Ürün kategorileri, ürün detay sayfaları ve sepet akışıyla komisyonsuz, kendi markanızla satış yapabileceğiniz online mağaza.',
+    tags: ['Ürün Kataloğu', 'Kategoriler', 'Sepet & Sipariş', 'Mobil Uyumlu']
+  },
+  {
+    title: 'Demo Dernek',
+    domain: 'demo-association.aliagayazilim.com',
+    url: 'https://demo-association.aliagayazilim.com/',
+    image: 'assets/img/demo/demo-association.webp',
+    label: 'Dernek & Vakıf',
+    summary: 'Dernek ve vakıflar için program, proje, etkinlik ve haber sayfaları, yönetim kurulu, gönüllü ve üyelik formları ile bağış sayfası.',
+    tags: ['Etkinlik & Haber', 'Yönetim Kurulu', 'Üyelik Formu', 'Bağış Sayfası']
+  },
+  {
+    title: 'Demo Kurumsal',
+    domain: 'demo-corporate.aliagayazilim.com',
+    url: 'https://demo-corporate.aliagayazilim.com/',
+    image: 'assets/img/demo/demo-corporate.webp',
+    label: 'Kurumsal Firma',
+    summary: 'Şirketler için hakkımızda, hizmetler, galeri, duyurular ve iletişim sayfalarıyla çok dilli, yönetimi kolay kurumsal web sitesi.',
+    tags: ['Kurumsal Sayfalar', 'Galeri & Video', 'Duyurular', 'TR / EN']
+  }
+];
+
+function renderDemoCards(routePath) {
+  const rootPrefix = getRootPrefix(routePath);
+  return `
+  <div class="references-grid">
+    ${DEMO_SITES.map(
+      (demo) => `
+      <article class="reference-card">
+        <div class="reference-browser-bar">
+          <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="browser-url">${demo.domain}</span>
+        </div>
+        <a href="${demo.url}" target="_blank" rel="noopener noreferrer" class="demo-preview" aria-label="${demo.title} önizlemesini aç">
+          <img src="${rootPrefix}${demo.image}" alt="${demo.title} ana sayfa önizlemesi" width="800" height="500" loading="lazy" decoding="async">
+        </a>
+        <div class="reference-visual">
+          <span class="reference-sector-badge">✓ ${demo.label}</span>
+          <h3 class="reference-domain-title">
+            <a href="${demo.url}" target="_blank" rel="noopener noreferrer" style="color:inherit;">${demo.title}</a>
+          </h3>
+          <span style="font-size:0.84rem; font-weight:700; color:var(--aliaga-blue);">Aliağa Yazılım tarafından hazırlandı</span>
+        </div>
+        <div class="reference-body">
+          <div>
+            <p style="font-size:0.93rem; color:var(--text-body);">${demo.summary}</p>
+            <div class="reference-tags">
+              ${demo.tags.map((t) => `<span class="reference-tag">${t}</span>`).join('')}
+            </div>
+          </div>
+          <div class="reference-actions">
+            <a href="${demo.url}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+              Demoyu İncele ↗
+            </a>
+          </div>
+        </div>
+      </article>`
+    ).join('')}
+  </div>`;
+}
+
+function buildDemoPage() {
+  const routePath = 'demo';
+  const breadcrumbs = [
+    { label: 'Ana Sayfa', route: '' },
+    { label: 'Demo', route: routePath }
+  ];
+
+  const html = `${renderHead({
+    routePath,
+    title: 'Demo Siteler | Gur CMS ile Hazırlanan Örnek Web Siteleri | Aliağa Yazılım',
+    description: 'Gur CMS ile hazırlanan demo web sitelerini canlı inceleyin: Demo Beauty, Demo Hizmet, Demo E-Ticaret, Demo Dernek ve Demo Kurumsal.',
+    keywords: ['gur cms demo', 'demo web sitesi', 'örnek kurumsal web sitesi', 'e-ticaret demo', 'dernek web sitesi demo', 'aliağa yazılım demo'],
+    breadcrumbs
+  })}
+<body>
+  ${renderHeader(routePath)}
+  ${renderBreadcrumbBar(routePath, breadcrumbs)}
+
+  <main id="main-content">
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Gur CMS Demo Siteleri</span>
+          <h1 class="section-title">Sitenizi Görmeden Karar Vermeyin: Canlı Demoları İnceleyin</h1>
+          <p class="section-desc">Aşağıdaki örnek siteler, kendi geliştirdiğimiz Gur CMS içerik yönetim sistemiyle hazırlandı. Her demoyu canlı olarak gezebilir, işletmenize en uygun yapıyı seçip size özel tasarımla hayata geçirebiliriz.</p>
+        </div>
+        ${renderDemoCards(routePath)}
+
+        <div style="margin-top:3.5rem; max-width:680px; margin-left:auto; margin-right:auto;">
+          ${renderConsultationCard({ cardTitle: 'Beğendiğiniz Demoyu Sizin İçin Uyarlayalım' })}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  ${renderFooter(routePath, 'Demo Site Talebi')}
+`;
+
+  return writePage(routePath, html);
+}
+
 // 6. REFERANSLAR, HAKKIMIZDA VE İLETİŞİM SAYFALARI
 function buildAboutAndContactPages() {
   const urls = [];
@@ -1521,8 +1634,8 @@ function buildAboutAndContactPages() {
   const refHtml = `${renderHead({
     routePath: refRoute,
     title: 'Referanslarımız & Tamamlanan Projeler | Aliağa Yazılım',
-    description: 'Aliağa Yazılım referansları: aliagakombibakim.com (Kombi Bakım Servisi), asmakinaotomasyon.com (Makina Otomasyon Yazılım Çözümleri), gursemabeauty.com (Güzellik ve Bakım Merkezi) ve kurumsal projelerimiz.',
-    keywords: ['aliağa yazılım referanslar', 'aliagakombibakim.com', 'asmakinaotomasyon.com', 'gursemabeauty.com', 'aliağa web tasarım referansları'],
+    description: 'Aliağa Yazılım referansları: aliagakombibakim.com (Kombi Bakım Servisi), asmakinaotomasyon.com (Makina Otomasyon Yazılım Çözümleri), izmircelikyapimetal.com (Demir Doğrama, Ferforje ve Çelik Yapı) ve kurumsal projelerimiz.',
+    keywords: ['aliağa yazılım referanslar', 'aliagakombibakim.com', 'asmakinaotomasyon.com', 'izmircelikyapimetal.com', 'aliağa web tasarım referansları'],
     breadcrumbs: refBreadcrumbs
   })}
 <body>
@@ -1754,6 +1867,7 @@ function buildAll() {
 
   // 3. Sektörler Fihristi, Hakkımızda, İletişim
   generatedUrls.push(buildSectorsIndexPage());
+  generatedUrls.push(buildDemoPage());
   generatedUrls.push(...buildAboutAndContactPages());
 
   // 4. 53 Sektör Hub Sayfası + 53 × 5 = 265 Sektörel Hizmet Sayfası
