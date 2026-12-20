@@ -500,7 +500,7 @@ function renderFooter(routePath, contextTitle = 'Ücretsiz Dijital Danışmanlı
             <li><a href="${pageHref(rootPrefix, 'yapay-zeka-destekli-musteri-temsilcisi')}">AI Müşteri Temsilcisi (7/24 Bot)</a></li>
             <li><a href="${pageHref(rootPrefix, 'kurumsal-yapay-zeka-donusum-hizmetleri')}">Kurumsal Yapay Zeka Dönüşümü</a></li>
             <li><a href="${pageHref(rootPrefix, 'sektorler')}">Tüm Sektörel Çözümler (53+)</a></li>
-            <li><a href="${pageHref(rootPrefix, 'demo')}">Demo Siteler (Gur CMS)</a></li>
+            <li><a href="${pageHref(rootPrefix, 'demo')}">Demo Siteler</a></li>
             <li><a href="${pageHref(rootPrefix, 'referanslar')}">Referanslarımız</a></li>
             <li><a href="${pageHref(rootPrefix, 'hakkimizda')}">Hakkımızda</a></li>
             <li><a href="${pageHref(rootPrefix, 'iletisim')}">İletişim &amp; Destek Talebi</a></li>
@@ -1491,7 +1491,7 @@ function buildSectorsIndexPage() {
   return writePage(routePath, html);
 }
 
-// 5b. DEMO SAYFASI (Gur CMS ile hazırlanan demo siteler)
+// 5b. DEMO SAYFASI (demo siteler)
 // Adresler değişirse yalnızca buradaki url / domain alanlarını güncelleyin.
 const DEMO_SITES = [
   {
@@ -1589,9 +1589,9 @@ function buildDemoPage() {
 
   const html = `${renderHead({
     routePath,
-    title: 'Demo Siteler | Gur CMS ile Hazırlanan Örnek Web Siteleri | Aliağa Yazılım',
-    description: 'Gur CMS ile hazırlanan demo web sitelerini canlı inceleyin: Demo Beauty, Demo Hizmet, Demo E-Ticaret, Demo Dernek ve Demo Kurumsal.',
-    keywords: ['gur cms demo', 'demo web sitesi', 'örnek kurumsal web sitesi', 'e-ticaret demo', 'dernek web sitesi demo', 'aliağa yazılım demo'],
+    title: 'Demo Siteler | Canlı Örnek Web Siteleri | Aliağa Yazılım',
+    description: 'Aliağa Yazılım tarafından hazırlanan demo web sitelerini canlı inceleyin: Demo Beauty, Demo Hizmet, Demo E-Ticaret, Demo Dernek ve Demo Kurumsal.',
+    keywords: ['aliağa yazılım demo siteler', 'demo web sitesi', 'örnek kurumsal web sitesi', 'e-ticaret demo', 'dernek web sitesi demo', 'aliağa yazılım demo'],
     breadcrumbs
   })}
 <body>
@@ -1602,9 +1602,9 @@ function buildDemoPage() {
     <section class="section section-soft">
       <div class="container">
         <div class="section-header">
-          <span class="section-eyebrow">Gur CMS Demo Siteleri</span>
+          <span class="section-eyebrow">Demo Sitelerimiz</span>
           <h1 class="section-title">Sitenizi Görmeden Karar Vermeyin: Canlı Demoları İnceleyin</h1>
-          <p class="section-desc">Aşağıdaki örnek siteler, kendi geliştirdiğimiz Gur CMS içerik yönetim sistemiyle hazırlandı. Her demoyu canlı olarak gezebilir, işletmenize en uygun yapıyı seçip size özel tasarımla hayata geçirebiliriz.</p>
+          <p class="section-desc">Aşağıdaki örnek siteler Aliağa Yazılım tarafından hazırlandı. Her demoyu canlı olarak gezebilir, işletmenize en uygun yapıyı seçip size özel tasarımla hayata geçirebiliriz.</p>
         </div>
         ${renderDemoCards(routePath)}
 
